@@ -10,14 +10,12 @@ Drinky 0,3 l; Gin tonic; 140
 Panáky; Nicolaus vodka; 60
 Panáky; Božkov; 60
 Panáky; Republica; 80
-Panáky; Beefeater gin; 80
 Panáky; Jägermeister; 80
 Panáky; Jack Honey; 80
 Panáky; Bumbu; 150
 Pivo a nealko; Černá Hora; 50
 Pivo a nealko; Kofola; 50
 Pivo a nealko; Džus; 50
-Pivo a nealko; Tonik; 50
 Pivo a nealko; Tiger; 50
 Pivo a nealko; Voda; 30
 Kýbl 5 l; Kýbl Křídla; 1200
