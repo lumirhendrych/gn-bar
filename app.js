@@ -5,7 +5,6 @@ const VYCHOZI_CENIK = `Drinky 0,3 l; Křídla; 120
 Drinky 0,3 l; Vodka džus; 120
 Drinky 0,3 l; Vodka Sprite; 120
 Drinky 0,3 l; Morgan a cola; 120
-Drinky 0,3 l; Skinny Bitch; 120
 Drinky 0,3 l; Gin tonic; 140
 Panáky; Nicolaus vodka; 60
 Panáky; Božkov; 60
@@ -14,7 +13,7 @@ Panáky; Jägermeister; 80
 Panáky; Jack Honey; 80
 Panáky; Bumbu; 150
 Pivo a nealko; Černá Hora; 50
-Pivo a nealko; Kofola; 50
+Pivo a nealko; Coca-Cola; 50
 Pivo a nealko; Džus; 50
 Pivo a nealko; Tiger; 50
 Pivo a nealko; Voda; 30
